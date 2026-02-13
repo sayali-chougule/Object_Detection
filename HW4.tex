@@ -1,0 +1,77 @@
+\title{CS 614 - Applications of Machine Learning }
+\author{
+Programming Assignment 4\\
+Faster R-CNN for Object Detection\\
+Winter 2026
+}
+\date{}
+\documentclass[12pt]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{comment}
+\usepackage{amsmath}
+\usepackage{verbatim}
+\usepackage{multirow}  %% To have multirows in table
+\includecomment{versionB}
+\usepackage{listings}
+%\excludecomment{versionB}
+
+\usepackage{xcolor}
+\usepackage{hyperref}
+\newcommand\red[1]{\textcolor{red}{#1}} % add \red{} command 
+
+
+\begin{document}
+\maketitle
+
+
+\section*{Introduction}
+In this assignment we'll use a \textbf{pretrained} Faster R-CNN to detect objects in an image.  We will generally follow the following article/tutorial:
+
+\begin{verbatim}https://docs.pytorch.org/tutorials/intermediate/torchvision_tutorial.html \end{verbatim}
+
+\section*{Grading}
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{|l|l|}
+\hline
+Proper Submission & 2pts\\
+Can run notebook & 2pts\\
+Notebook produces same results as in technical document & 2pts\\
+Reasonable results & 2pts\\
+Techincal document contains requested information & 2pts\\
+\hline
+\end{tabular}
+\caption{Grading Rubric}
+\end{center}
+\end{table}
+
+\newpage
+\newpage
+\section{Technical Document}
+Work your way through the Jupyter notebook.  This technical report will include
+\begin{enumerate}
+\item Description of the pretrained model, including:
+	\begin{itemize}
+	\item Image or description of architecture
+	\item Description of the dataset it was trained on.
+	\end{itemize}
+\item A $2\times 2$ grid of images.  For each test image, its corresponding rows should include:
+	\begin{itemize}
+	\item Original input image
+	\item Detection with Bounding Boxes
+	\end{itemize}
+\item Description of any additional details, resources, pre or post processing that one done.  This should include your choise of \textbf{threshold}, and why.
+\end{enumerate}
+	
+\section{Submission}
+Submit to BBlearn the following:
+\begin{itemize}
+\item Your completed Jupyter Notebook.
+\item A PDF of your technical document
+\end{itemize}
+
+
+\end{document}
+
